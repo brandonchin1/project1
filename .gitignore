@@ -1,0 +1,34 @@
+cat > /Users/bchin/Desktop/projects/project1/.gitignore << 'EOF'
+# MacOS junk
+.DS_Store
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+
+# Virtual env (only if you ever create one inside the project)
+venv/
+
+# VS Code workspace files
+.vscode/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Test & tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Coverage & reports
+.coverage
+htmlcov/
+
+# Logs & local secrets
+*.log
+.env
+
+# Data & model artifacts (optional—uncomment if you want them ignored)
+# data/
+# models/
+EOF
